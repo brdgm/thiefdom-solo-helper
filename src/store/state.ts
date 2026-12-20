@@ -13,7 +13,9 @@ export const useStateStore = defineStore(`${name}.state`, {
       setup: {
         playerColors: [PlayerColor.YELLOW, PlayerColor.PURPLE]
       },
-      rounds: []
+      rounds: [],
+      finalScoringAmount: undefined,
+      gameStatsSend: false
     } as State
   },
   actions: {
